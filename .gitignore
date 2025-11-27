@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Ignore Android build outputs
+/app/build/
+
+# Specifically ignore these large ONNX and JAR assets (optional redundancy)
+*/me5_small_int8.onnx
+*/me5_small_int8_ir9.onnx
+*.onnx.jar
+		
+# Ignore APKs
+*.apk
+
+app/libs/gemma3_q4.aar
